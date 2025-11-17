@@ -1,0 +1,4 @@
+1.0K	/c/Users/admin/orders/completed
+2.0K	/c/Users/admin/orders/logs
+0	/c/Users/admin/orders/pending
+4.0K	/c/Users/admin/orders
